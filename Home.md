@@ -5,11 +5,4 @@ Welcome to the ATM wiki!
 
 ***
 
-### STEP 2 : RUN THE COMMAND ON MySQL.
-`create database atm;`
-`use atm;`
-`create table atm(user varchar(25),pin varchar(25),balance float(23,2));`
-
-***
-
-### STEP 3 : SAVE THE FILE "atm.csv" IN THE SAME LOCATION AS THE "atm.py".
+### STEP 2 : SAVE THE FILE "atm.sql" IN THE SAME LOCATION AS THE "atm.py".
